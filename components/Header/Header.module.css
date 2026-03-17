@@ -1,0 +1,16 @@
+.fundoHeader {
+    background-color: #ffffff;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-item form input {
+    width: 250px; /* Tamanho da barra de pesquisa */
+    border-radius: 30px;
+    padding-left: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.nav-item form input:focus {
+    box-shadow: none; /* Remove o efeito de sombra do input quando focado */
+}
